@@ -44,7 +44,8 @@ The dataset is available for download on Hugging Face: **[https://huggingface.co
 * System submission deadline: January 4, 2027   
 * Paper submission deadline: January 11, 2027  
 * Notification of acceptance: February 8, 2027  
-* Camera-ready deadline: February 16, 2027 
+* Camera-ready deadline: February 16, 2027
+* Workshop: May 11, 2027 (TBC)
 
 ## Organizers
 
