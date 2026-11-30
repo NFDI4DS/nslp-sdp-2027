@@ -24,13 +24,13 @@ Participants can take part in one or both subtasks. We highly encourage all team
 
 ## Competition Platform
 
-The shared task is available on Codabench: TBA
+The shared task is available on Codabench: **[https://www.codabench.org/competitions/18752/](https://www.codabench.org/competitions/18752/)**
 
 All updates and details on the competition will be published there.
 
 ## Dataset
 
-The dataset is available for download on Hugging Face: TBA
+The dataset is available for download on Hugging Face: **[https://huggingface.co/datasets/katebor/SciVQA-2027](https://huggingface.co/datasets/katebor/SciVQA-2027)**
 
 ## Evaluation 
 
