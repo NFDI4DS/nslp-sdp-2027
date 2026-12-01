@@ -13,6 +13,9 @@ Reproducing machine learning (ML) research requires structured access to the mod
 
 The Entity and Relation Extraction (ERE) task builds on 10 entity and 18 relation types describing ML-related information in full texts of scientific publications.
 
+## Participation on Competion Platform
+* [IE4ML on Codabench](https://www.codabench.org/competitions/18734/)
+
 ## Important Dates
 * Dataset release: December 1, 2026  
 * System submission deadline: January 4, 2027   
@@ -25,8 +28,6 @@ For this shared task we defined two subtasks:
  * Named Entity Recognition (NER) of ML-Related Enitities
  * Joint Entity and Relation Extraction of ML-Related Entities
 
-## Participation on Competion Platform
- * [IE4ML on Codabench](https://www.codabench.org/competitions/18734/)
 
 ## Organizers
  * Wolf Otto (GESIS - Leibniz Institute for the Social Sciences, Cologne, Germany)
