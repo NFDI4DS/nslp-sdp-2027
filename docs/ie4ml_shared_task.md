@@ -13,7 +13,7 @@ Reproducing machine learning (ML) research requires structured access to the mod
 
 The Entity and Relation Extraction (ERE) task builds on 10 entity and 18 relation types describing ML-related information in full texts of scientific publications.
 
-## Participation on Competion Platform
+## Participation on Codabench
 * [IE4ML on Codabench](https://www.codabench.org/competitions/18734/)
 
 ## Important Dates
