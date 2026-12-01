@@ -25,8 +25,8 @@ For this shared task we defined two subtasks:
  * Named Entity Recognition (NER) of ML-Related Enitities
  * Joint Entity and Relation Extraction of ML-Related Entities
 
-## Competion Platform
- * TBA
+## Participation on Competion Platform
+ * [IE4ML on Codabench](https://www.codabench.org/competitions/18734/)
 
 ## Organizers
  * Wolf Otto (GESIS - Leibniz Institute for the Social Sciences, Cologne, Germany)
@@ -35,7 +35,7 @@ For this shared task we defined two subtasks:
  * Stefan Dietze (GESIS - Leibniz Institute for the Social Sciences, Cologne, Germany)
 
 ## Contact
- * wolfgang.otto@gesis.org
+ * [Wolf Otto](https://www.gesis.org/en/institute/about-us/staff/person/Wolfgang.Otto)
 
 ## References
  * Otto, W., Zloch, M., Gan, L., Karmakar, S., & Dietze, S. 2023. GSAP-NER: A Novel Task, Corpus, and Baseline for Scholarly Entity Extraction Focused on Machine Learning Models and Datasets . Findings of the Association for Computational Linguistics: EMNLP 2023 (pp. 8166–8176), Singapore.
