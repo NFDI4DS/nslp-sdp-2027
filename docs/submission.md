@@ -16,4 +16,4 @@ The NSLP-SDP 2027 workshop invites **methodological, resource, evaluation, syste
 * Submissions **must be in PDF**, formatted in the WebConf 2027 style, i.e., the usual **ACM proceedings** two-column page style. In LaTeX, please use: \documentclass[sigconf, review]{acmart}.
 * The proceedings of this workshop will be published as part of the **WebConf 2027 Companion Proceedings**.
 * NSLP-SDP 2027 is an **in-person workshop**. At least **one author per contribution must register** for the workshop and present in person.
-* All submissions are done via **OpenReview** – the link will be provided soon.
+* All submissions are done via **OpenReview**: <a href="https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/NSLP-SDP">https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/NSLP-SDP</a>
